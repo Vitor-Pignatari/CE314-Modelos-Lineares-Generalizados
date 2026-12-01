@@ -1,0 +1,4 @@
+"modelo","AIC","dispersao_pearson","predicoes_negativas","zeros_observados","zeros_esperados"
+"Linear (MQO)",1268.14347332313,NA,8,14,NA
+"Poisson",1912.09789536994,15.5536478867431,0,14,6.57570880902758
+"Binomial Negativa",925.093752471229,1.66425501378617,0,14,17.0952721259801
